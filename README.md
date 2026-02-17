@@ -78,6 +78,10 @@ Seed creates:
 - Demo store
 - Demo products with INR decimal price values
 
+Demo user credentials after seed:
+- Email: `demo@storebuilder.local` (or `DEMO_OWNER_EMAIL` if set)
+- Password: `demo123456` (or `DEMO_OWNER_PASSWORD` if set)
+
 ## Route Map
 - `/` landing
 - `/auth/signup`, `/auth/login`

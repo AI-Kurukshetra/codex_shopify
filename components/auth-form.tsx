@@ -13,6 +13,8 @@ type Props = {
 };
 
 const AUTH_TIMEOUT_MS = 15000;
+const DEMO_EMAIL = "demo@storebuilder.local";
+const DEMO_PASSWORD = "demo123456";
 
 async function withTimeout<T>(promise: Promise<T>, label: string, timeoutMs = AUTH_TIMEOUT_MS): Promise<T> {
   let timer: ReturnType<typeof setTimeout> | undefined;
@@ -29,8 +31,8 @@ async function withTimeout<T>(promise: Promise<T>, label: string, timeoutMs = AU
 
 export function AuthForm({ mode }: Props) {
   const router = useRouter();
-  const [email, setEmail] = useState("");
-  const [password, setPassword] = useState("");
+  const [email, setEmail] = useState(DEMO_EMAIL);
+  const [password, setPassword] = useState(DEMO_PASSWORD);
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState<string | null>(null);
 
